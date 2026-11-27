@@ -1,12 +1,18 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Where To Fuel – Datenschutzerklärung</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap">
 <style>
+  /* No web fonts: the page loads nothing from other servers (a font from Google Fonts would send
+     every visitor's IP address to Google). */
   :root {
     --bg: #ffffff;
     --bg-tint: #f0f6ff;
     --text: #111827;
     --text-sec: #4b5563;
-    --text-muted: #9ca3af;
+    --text-muted: #6b7280;
     --accent: #1565C0;
     --accent-light: #dbeafe;
     --border: #e5e7eb;
@@ -18,7 +24,7 @@
       --bg-tint: #1e2d45;
       --text: #f1f5f9;
       --text-sec: #94a3b8;
-      --text-muted: #64748b;
+      --text-muted: #8391a7;
       --accent: #60a5fa;
       --accent-light: #1e3a5f;
       --border: #1e293b;
@@ -29,14 +35,14 @@
     --bg-tint: #1e2d45;
     --text: #f1f5f9;
     --text-sec: #94a3b8;
-    --text-muted: #64748b;
+    --text-muted: #8391a7;
     --accent: #60a5fa;
     --accent-light: #1e3a5f;
     --border: #1e293b;
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: 'DM Sans', system-ui, sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
     font-size: 16px;
@@ -44,7 +50,7 @@
     -webkit-font-smoothing: antialiased;
   }
   .header {
-    background: var(--accent);
+    background: #1565C0;
     padding: 48px 24px 40px;
     text-align: center;
   }
@@ -53,7 +59,7 @@
     font-weight: 600;
     letter-spacing: .12em;
     text-transform: uppercase;
-    color: rgba(255,255,255,0.65);
+    color: rgba(255,255,255,0.7);
     margin-bottom: 10px;
   }
   .header h1 {
@@ -66,12 +72,12 @@
   .header-date {
     margin-top: 10px;
     font-size: 13px;
-    color: rgba(255,255,255,0.55);
+    color: rgba(255,255,255,0.7);
   }
   .container {
     max-width: 680px;
     margin: 0 auto;
-    padding: 0 24px 80px;
+    padding: 0 20px 80px;
   }
   .intro {
     background: var(--bg-tint);
@@ -83,7 +89,7 @@
     color: var(--text-sec);
     line-height: 1.7;
   }
-  .section { margin-bottom: 48px; }
+  .section { margin: 48px 0; }
   .section-label {
     font-size: 10px;
     font-weight: 600;
@@ -99,6 +105,12 @@
     margin-bottom: 16px;
     text-wrap: balance;
     line-height: 1.35;
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 24px 0 8px;
   }
   p { color: var(--text-sec); margin-bottom: 14px; }
   p:last-child { margin-bottom: 0; }
@@ -124,11 +136,13 @@
     border-radius: var(--radius);
     padding: 14px 16px;
   }
-  .service-name { font-weight: 500; color: var(--text); font-size: 14px; }
-  .service-desc { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+  .service-name { font-weight: 600; color: var(--text); font-size: 15px; }
+  .service-desc { font-size: 14px; color: var(--text-sec); margin-top: 4px; line-height: 1.6; }
+  .service-desc b { font-weight: 600; color: var(--text); }
   .divider { border: none; border-top: 1px solid var(--border); margin: 0; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+  a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
   .contact-box {
     background: var(--bg-tint);
     border: 1px solid var(--border);
@@ -144,128 +158,196 @@
     border-top: 1px solid var(--border);
   }
 </style>
+</head>
+<body>
 
 <div class="header">
   <div class="header-label">Where To Fuel</div>
-  <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.75">Privacy Policy</span></h1>
-  <div class="header-date">Zuletzt aktualisiert · Last updated: August 2026</div>
+  <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.8">Privacy Policy</span></h1>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 28. November 2026</div>
 </div>
 
 <div class="container">
 
   <div class="intro">
-    Diese App sammelt ausschließlich die Daten, die zur Berechnung von Kraftstoffrouten benötigt werden. Es werden keine Nutzerkonten angelegt und keine persönlichen Daten auf Servern des Entwicklers gespeichert.<br><br>
-    <em>This app collects only the data necessary to calculate fuel routes. No user accounts are created and no personal data is stored on the developer's servers.</em>
+    Where To Fuel zeigt dir, wo sich das Tanken auf deiner Route lohnt. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Der Entwickler betreibt keine eigenen Server und erhält von der App keine Daten über dich. Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.<br><br>
+    <em>Where To Fuel shows you where refuelling on your route pays off. The app has no user accounts, no ads, no tracking and no analytics. The developer runs no servers of their own and receives no data about you from the app. Data is sent only to the services listed below, and only when a feature needs it.</em>
   </div>
 
   <div class="section">
     <div class="section-label">1 · Verantwortlicher / Controller</div>
     <h2>Wer ist verantwortlich?</h2>
-    <p>Verantwortlich im Sinne der DSGVO für die Verarbeitung personenbezogener Daten durch diese App ist:</p>
+    <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
     <div class="contact-box">
       <strong>Simon Stromberg</strong><br>
-      strommytech@gmail.com
+      <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>
     </div>
   </div>
 
   <hr class="divider">
 
-  <div class="section" style="margin-top:48px">
-    <div class="section-label">2 · Erhobene Daten / Data Collected</div>
-    <h2>Welche Daten werden verarbeitet?</h2>
-
-    <p><strong>Standortdaten (GPS)</strong></p>
-    <p>Die App fordert Zugriff auf deinen Gerätestandort (GPS), um:</p>
+  <div class="section">
+    <div class="section-label">2 · Standort / Location</div>
+    <h2>Wofür die App deinen Standort nutzt</h2>
+    <p>Mit deiner Erlaubnis (Android-Berechtigung „Standort“, genau oder ungefähr; auf dem iPhone „Beim Verwenden der App“) nutzt die App deinen Standort, solange du sie verwendest – auf dem Handy, in Android Auto oder in CarPlay. Einen Zugriff im Hintergrund fordert sie nicht an. Der Standort dient dazu,</p>
     <ul>
-      <li>Tankstellen in deiner Nähe zu finden</li>
-      <li>Deine aktuelle Position als Startpunkt für Routenberechnungen zu verwenden</li>
+      <li>Tankstellen in deiner Nähe zu finden,</li>
+      <li>deine Position als Startpunkt einer Route zu verwenden,</li>
+      <li>dich auf der Karte anzuzeigen, auch auf der Karte in Android Auto, und</li>
+      <li>in CarPlay eine Fahrt ab deiner aktuellen Position zu berechnen, wenn du „Neu berechnen“ oder eines der letzten Ziele wählst.</li>
     </ul>
-    <p>Standortdaten werden nicht dauerhaft gespeichert. Sie werden ausschließlich im Arbeitsspeicher gehalten und bei Schließen der App verworfen. Koordinaten werden an Drittanbieter-APIs übertragen (siehe Abschnitt 3).</p>
-
-    <p style="margin-top:20px"><strong>Lokal gespeicherte Einstellungen</strong></p>
-    <p>Folgende Einstellungen werden ausschließlich lokal auf deinem Gerät gespeichert:</p>
-    <ul>
-      <li>Kraftstofftyp (Diesel, Super E5, E10, Super Plus)</li>
-      <li>Tankgröße und aktueller Füllstand</li>
-      <li>Fahrzeugverbrauch und Verschleißkosten</li>
-      <li>Maximale Umwegzeit</li>
-      <li>Premium-Status (nach Kauf oder Gutscheincode)</li>
-    </ul>
-    <p>Diese Daten verlassen dein Gerät nicht und werden nie an den Entwickler übertragen.</p>
-
-    <p style="margin-top:20px"><strong>In-App-Käufe</strong></p>
-    <p>Zahlungen werden ausschließlich über Google Play Billing abgewickelt. Der Entwickler erhält keine Zahlungsdaten. Es gelten die Datenschutzbestimmungen von Google.</p>
+    <p>Dafür gehen Koordinaten an Tankerkönig und OSRM (siehe Abschnitt 4), aber nie an den Entwickler. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
   </div>
 
   <hr class="divider">
 
-  <div class="section" style="margin-top:48px">
-    <div class="section-label">3 · Drittanbieter / Third-Party Services</div>
-    <h2>Welche externen Dienste werden genutzt?</h2>
-    <p>Zur Kernfunktion der App werden folgende Drittanbieter-Dienste verwendet. Dabei werden Koordinaten oder Suchanfragen übertragen, aber keine personenbezogenen Merkmale wie Name oder E-Mail.</p>
+  <div class="section">
+    <div class="section-label">3 · Auf deinem Gerät / On your device</div>
+    <h2>Was nur auf deinem Gerät gespeichert wird</h2>
+    <p>Folgende Daten speichert die App ausschließlich lokal auf deinem Gerät. Sie werden nicht an den Entwickler übertragen:</p>
+    <ul>
+      <li><strong>Einstellungen:</strong> Kraftstoffart, Tankgröße, Verbrauch, Kosten pro Kilometer, maximaler Umweg, Reichweite, Sprache, Hell/Dunkel, Preisanzeige und der Schalter „Debug-Werkzeuge“</li>
+      <li><strong>Deine Tankrabatte:</strong> Marke oder Name, Ort oder Postleitzahl und Betrag</li>
+      <li><strong>Zuletzt bekannte Position</strong> (Breiten- und Längengrad mit Zeitpunkt): Damit öffnet die Karte dort, wo du zuletzt warst, und Android Auto bzw. CarPlay können eine höchstens 15 Minuten alte Position verwenden. Sie wird bei jeder neuen Position überschrieben.</li>
+      <li><strong>Fahrtdaten für Android Auto und CarPlay:</strong> die aktuelle Route, die Tankstellenvorschläge und der Name des Ziels, damit das Auto sie anzeigen und neu berechnen kann</li>
+      <li><strong>Letzte Ziele (nur iPhone):</strong> Name und Koordinaten deiner letzten fünf Ziele. CarPlay erlaubt Tank-Apps keine Zielsuche im Auto; über diese Liste kannst du dort ein Ziel wählen. Ältere Einträge fallen heraus.</li>
+      <li><strong>Protokolle von Android Auto bzw. CarPlay:</strong> ein Absturzprotokoll und ein Ablaufprotokoll der letzten 120 Ereignisse. Es kann eingegebene oder gesprochene Suchbegriffe und Ziele enthalten. Es dient der Fehlersuche, ist nur bei eingeschalteten Debug-Werkzeugen sichtbar und verlässt das Gerät nur, wenn du es selbst per E-Mail sendest (siehe Abschnitt 5).</li>
+      <li><strong>Premium-Status</strong> nach einem Kauf oder einem Gutscheincode; Gutscheincodes werden in der App geprüft und nicht übertragen</li>
+      <li><strong>Zähler der Abfragen pro Tag</strong> bei den Preis- und Routendiensten</li>
+      <li><strong>Zwischenspeicher der Kartenkacheln</strong>, damit die Karte schneller lädt</li>
+    </ul>
+    <p>Du löschst all das über Android-Einstellungen → Apps → Where To Fuel → Speicher → „Daten löschen“ oder indem du die App deinstallierst. Auf dem iPhone löschst du die Daten, indem du die App löschst (Einstellungen → Allgemein → iPhone-Speicher → Where To Fuel → „App löschen“; „App auslagern“ behält die Daten).</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">4 · Drittanbieter / Third-Party Services</div>
+    <h2>Welche externen Dienste genutzt werden</h2>
+    <p>Für ihre Funktionen ruft die App folgende Dienste auf. Bei jedem Abruf erhält der Dienst technisch bedingt deine IP-Adresse. Name, E-Mail-Adresse oder Gerätekennungen sendet die App nicht. Die Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen.</p>
 
     <ul class="service-list">
       <li class="service-item">
-        <div class="service-name">Tankerkönig API</div>
-        <div class="service-desc">Übertragung: GPS-Koordinaten und Suchradius · Zweck: Kraftstoffpreise abrufen · <a href="https://creativecommons.tankerkoenig.de/" target="_blank">tankerkoenig.de</a></div>
+        <div class="service-name">Tankerkönig – Kraftstoffpreise</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten (dein Standort oder die Mitte des Kartenausschnitts) mit Suchradius sowie Kennungen von Tankstellen · <b>Zweck:</b> Tankstellen und aktuelle Preise der Markttransparenzstelle für Kraftstoffe · <a href="https://creativecommons.tankerkoenig.de/" target="_blank" rel="noopener">tankerkoenig.de</a></div>
       </li>
       <li class="service-item">
-        <div class="service-name">OSRM (Open Source Routing Machine)</div>
-        <div class="service-desc">Übertragung: Start- und Zielkoordinaten · Zweck: Routenberechnung · Betrieben von der OSRM-Community, keine Datenspeicherung zugesichert</div>
+        <div class="service-name">OSRM-Routenserver (FOSSGIS e.V.) – Routenberechnung</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten von Start, Ziel und Tankstellen · <b>Zweck:</b> Route sowie Umweg zu jeder Tankstelle · Öffentlicher Server mit der Open-Source-Software OSRM, betrieben vom FOSSGIS e.V.; die Anfragen werden dort in einem Server-Protokoll gespeichert · <a href="https://www.fossgis.de/" target="_blank" rel="noopener">fossgis.de</a></div>
       </li>
       <li class="service-item">
-        <div class="service-name">Nominatim / OpenStreetMap</div>
-        <div class="service-desc">Übertragung: Suchanfragen (Ortsname) · Zweck: Adresssuche (Ziel eingeben) · <a href="https://www.openstreetmap.org/copyright" target="_blank">openstreetmap.org</a></div>
+        <div class="service-name">Photon (komoot) – Ortssuche und Adressen</div>
+        <div class="service-desc"><b>Übermittelt:</b> der Text, den du in die Felder für Start und Ziel tippst oder in Android Auto eingibst bzw. sprichst – ohne deinen Standort –, sowie die Koordinaten eines Punkts, den du auf der Karte lange drückst · <b>Zweck:</b> Vorschläge für Orte und Adressen, Ziel finden bzw. die Adresse des Punkts anzeigen · Anbieter: komoot GmbH · <a href="https://www.komoot.com/privacy" target="_blank" rel="noopener">komoot.com/privacy</a></div>
       </li>
       <li class="service-item">
-        <div class="service-name">OpenFreeMap</div>
-        <div class="service-desc">Übertragung: Kartenausschnitt-Koordinaten · Zweck: Kartendarstellung (Kartenkacheln) · <a href="https://openfreemap.org" target="_blank">openfreemap.org</a></div>
+        <div class="service-name">OpenFreeMap – Karte auf dem Handy</div>
+        <div class="service-desc"><b>Übermittelt:</b> welche Kartenkacheln geladen werden, also der angezeigte Kartenausschnitt · <b>Zweck:</b> Kartendarstellung · <a href="https://openfreemap.org/" target="_blank" rel="noopener">openfreemap.org</a></div>
       </li>
       <li class="service-item">
-        <div class="service-name">Google Play Billing</div>
-        <div class="service-desc">Zweck: Abwicklung von In-App-Käufen · Datenschutz: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></div>
+        <div class="service-name">OpenStreetMap-Kartenkacheln (OpenStreetMap Foundation) – Karte in Android Auto</div>
+        <div class="service-desc"><b>Übermittelt:</b> welche Kartenkacheln geladen werden, also der angezeigte Kartenausschnitt · <b>Zweck:</b> Karte in Android Auto und Ersatzkarte auf dem Handy, falls OpenFreeMap nicht erreichbar ist · <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">osmfoundation.org</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Google Maps – nur wenn du es öffnest</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten der Tankstelle und, beim Hinzufügen zur Route, von Start und Ziel – erst wenn du auf dem Handy „Navigieren“, „Zur Route hinzufügen“ oder das Kartensymbol einer Tankstelle antippst · <b>Zweck:</b> Navigation in Google Maps (auf dem iPhone nur, wenn die Google-Maps-App installiert ist; sonst Apple Karten) · Anbieter: Google · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Android Auto (Google)</div>
+        <div class="service-desc"><b>Übermittelt:</b> die Inhalte der Auto-Bildschirme (Karte, Tankstellen, Preise) an die Android-Auto-App, die sie im Auto anzeigt · Anbieter: Google · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Apple Karten – nur wenn du es öffnest</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten der Tankstelle (und, auf dem iPhone, des Starts) – erst wenn du in CarPlay „Navigieren“ antippst oder auf einem iPhone ohne die Google-Maps-App „Navigieren“, „Zur Route hinzufügen“ oder das Kartensymbol einer Tankstelle · <b>Zweck:</b> Navigation in Apple Karten · Anbieter: Apple · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">CarPlay (Apple)</div>
+        <div class="service-desc"><b>Übermittelt:</b> die Inhalte der Auto-Bildschirme (Tankstellen, Preise, Ziele) an CarPlay, das sie im Auto anzeigt; die Karte in CarPlay ist die Karte von Apple · Anbieter: Apple · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Google Play – Installation und In-App-Käufe</div>
+        <div class="service-desc"><b>Zweck:</b> Installation, Updates und die Abwicklung von Käufen über Google Play Billing. Der Entwickler erhält keine Zahlungsdaten. · Anbieter: Google · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">App Store und TestFlight – Installation und In-App-Käufe auf dem iPhone</div>
+        <div class="service-desc"><b>Zweck:</b> Installation, Updates und die Abwicklung von Käufen über den App Store. Der Entwickler erhält keine Zahlungsdaten. Bei Testversionen über TestFlight erhält der Entwickler von Apple Absturzberichte und das Feedback, das du in TestFlight sendest, sowie bei einer Einladung per E-Mail deinen Namen und deine E-Mail-Adresse. · Anbieter: Apple · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></div>
       </li>
     </ul>
   </div>
 
   <hr class="divider">
 
-  <div class="section" style="margin-top:48px">
-    <div class="section-label">4 · Rechtsgrundlage / Legal Basis</div>
-    <h2>Rechtsgrundlage der Verarbeitung</h2>
-    <p>Die Verarbeitung von Standortdaten erfolgt auf Basis deiner ausdrücklichen Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du über die Systemberechtigungen deines Geräts erteilst und jederzeit widerrufen kannst. Die Verarbeitung von Einstellungsdaten erfolgt zur Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO) – ohne diese Daten kann die App nicht funktionieren.</p>
+  <div class="section">
+    <div class="section-label">5 · Feedback / Feedback &amp; Error Reports</div>
+    <h2>Feedback und Fehlerberichte</h2>
+    <p>Feedback, Fehlerberichte und die Protokolle von Android Auto bzw. CarPlay sendest du per E-Mail. Die App öffnet dafür nur dein E-Mail-Programm mit einem vorausgefüllten Text. Ob und was du sendest, entscheidest du selbst. Je nach Bericht und deiner Wahl kann der Text enthalten:</p>
+    <ul>
+      <li>App-Version, Gerätemodell und Android- bzw. iOS-Version</li>
+      <li>deine Einstellungen (Kraftstoff, Verbrauch, Tankgröße, maximaler Umweg) und die Zahl der Abfragen des Tages</li>
+      <li>bei einem Absturz: Fehlermeldung, technischen Ablauf, den letzten Schritt und den Namen des Ziels</li>
+      <li>bei den Protokollen von Android Auto bzw. CarPlay: deren Inhalt (siehe Abschnitt 3)</li>
+    </ul>
+    <p>Der Entwickler nutzt diese E-Mails nur, um dir zu antworten und Fehler zu beheben, und löscht sie, wenn sie dafür nicht mehr gebraucht werden. Das Postfach des Entwicklers wird bei Google (Gmail) geführt.</p>
   </div>
 
   <hr class="divider">
 
-  <div class="section" style="margin-top:48px">
-    <div class="section-label">5 · Deine Rechte / Your Rights</div>
-    <h2>Deine Rechte nach DSGVO</h2>
-    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Da der Entwickler keine personenbezogenen Daten speichert, können alle lokal gespeicherten Daten durch Deinstallation der App vollständig gelöscht werden. Standortberechtigung kann in den Geräteeinstellungen jederzeit widerrufen werden.</p>
-    <p>Bei Fragen oder Beschwerden wende dich an: <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a></p>
-    <p>Du hast außerdem das Recht, Beschwerde bei einer Datenschutzaufsichtsbehörde einzulegen.</p>
+  <div class="section">
+    <div class="section-label">6 · Rechtsgrundlagen / Legal Basis</div>
+    <h2>Rechtsgrundlagen</h2>
+    <ul>
+      <li><strong>Speichern auf deinem Gerät</strong> (Abschnitt 3): § 25 Abs. 2 Nr. 2 TDDDG – unbedingt erforderlich, damit die App die von dir gewünschten Funktionen bereitstellen kann.</li>
+      <li><strong>Standort und Abrufe bei den Diensten</strong> (Abschnitte 2 und 4): Art. 6 Abs. 1 lit. b DSGVO – zur Bereitstellung der Funktionen, die du nutzt. Den Standortzugriff erlaubst du über die Android- bzw. iPhone-Berechtigung und kannst ihn jederzeit entziehen.</li>
+      <li><strong>IP-Adresse beim Abruf</strong>: Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse daran, dass die Dienste technisch erreichbar sind.</li>
+      <li><strong>Feedback per E-Mail</strong> (Abschnitt 5): Art. 6 Abs. 1 lit. b und f DSGVO – Beantwortung deiner Anfrage und Verbesserung der App.</li>
+    </ul>
   </div>
 
   <hr class="divider">
 
-  <div class="section" style="margin-top:48px">
-    <div class="section-label">6 · Datensicherheit / Security</div>
+  <div class="section">
+    <div class="section-label">7 · Speicherdauer / Retention</div>
+    <h2>Wie lange Daten gespeichert werden</h2>
+    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; die Position wird laufend überschrieben, das Ablaufprotokoll behält nur die letzten 120 Ereignisse, die Liste der letzten Ziele nur fünf Einträge. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">8 · Deine Rechte / Your Rights</div>
+    <h2>Deine Rechte nach der DSGVO</h2>
+    <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Wende dich dafür an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Daten auf deinem Gerät kannst du jederzeit selbst löschen (Abschnitt 3). Für Daten bei den Drittanbietern wende dich bitte an diese.</p>
+    <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), etwa bei der Behörde deines Bundeslandes.</p>
+    <p>Eine automatisierte Entscheidungsfindung oder ein Profiling im Sinne von Art. 22 DSGVO findet nicht statt.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">9 · Datensicherheit / Security</div>
     <h2>Datensicherheit</h2>
-    <p>API-Schlüssel werden nicht in der App als lesbare Zeichenketten gespeichert, sondern beim Build-Prozess eingebettet. Alle Verbindungen zu Drittanbietern erfolgen über HTTPS. Da keine Nutzerdaten auf Servern des Entwicklers gespeichert werden, gibt es kein zentrales Datenleck-Risiko.</p>
+    <p>Alle Verbindungen zu den Diensten laufen verschlüsselt über HTTPS. Der Schlüssel für die Preisabfrage liegt nicht im Klartext in der App. Deine lokal gespeicherten Daten liegen im geschützten Speicherbereich der App, auf den andere Apps nicht zugreifen können. Da der Entwickler keine Server betreibt, gibt es dort auch keine Nutzerdaten, die abhandenkommen könnten.</p>
   </div>
 
   <hr class="divider">
 
-  <div class="section" style="margin-top:48px">
-    <div class="section-label">7 · Änderungen / Changes</div>
+  <div class="section">
+    <div class="section-label">10 · Diese Webseite / This Website</div>
+    <h2>Diese Webseite</h2>
+    <p>Diese Seite wird über GitHub Pages bereitgestellt, einen Dienst von GitHub, Inc. Beim Aufruf verarbeitet GitHub technisch bedingt deine IP-Adresse, unter anderem für die Auslieferung und die Sicherheit der Seite, auch in den USA (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub-Datenschutzerklärung</a>). Die Seite selbst setzt keine Cookies, nutzt kein Tracking und lädt keine Inhalte von anderen Servern.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section">
+    <div class="section-label">11 · Änderungen / Changes</div>
     <h2>Änderungen dieser Erklärung</h2>
-    <p>Bei wesentlichen Änderungen der Datenverarbeitung wird diese Datenschutzerklärung aktualisiert. Das Datum der letzten Aktualisierung ist oben angegeben.</p>
+    <p>Ändert sich die Datenverarbeitung der App, wird diese Erklärung angepasst. Das Datum der letzten Änderung steht oben.</p>
   </div>
 
   <hr class="divider">
 
-  <div class="section" style="margin-top:48px">
-    <div class="section-label">8 · Kontakt / Contact</div>
+  <div class="section">
+    <div class="section-label">12 · Kontakt / Contact</div>
     <h2>Kontakt</h2>
     <div class="contact-box">
       <strong>Simon Stromberg</strong><br>
@@ -279,3 +361,6 @@
 <div class="footer">
   Where To Fuel · © 2026 Simon Stromberg · <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>
 </div>
+
+</body>
+</html>
