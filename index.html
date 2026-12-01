@@ -164,7 +164,7 @@
 <div class="header">
   <div class="header-label">Where To Fuel</div>
   <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.8">Privacy Policy</span></h1>
-  <div class="header-date">Zuletzt aktualisiert · Last updated: 30. November 2026</div>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 1. Dezember 2026</div>
 </div>
 
 <div class="container">
@@ -200,7 +200,7 @@
       <li>dich auf der Karte anzuzeigen, auch auf der Karte in Android Auto, und</li>
       <li>in CarPlay eine Fahrt ab deiner aktuellen Position zu berechnen, wenn du „Neu berechnen“ oder eines der letzten Ziele wählst.</li>
     </ul>
-    <p>Dafür gehen Koordinaten an Tankerkönig, bei Suchen in Frankreich an die französische Preisdatenbank, und an OSRM (siehe Abschnitt 4), aber nie an den Entwickler. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
+    <p>Dafür gehen Koordinaten an Tankerkönig, bei Suchen in Frankreich an die französische Preisdatenbank, und an OSRM (siehe Abschnitt 4), aber nie an den Entwickler. Für Luxemburg ruft die App nur die Preisliste ab, ohne Koordinaten. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
   </div>
 
   <hr class="divider">
@@ -238,6 +238,10 @@
       <li class="service-item">
         <div class="service-name">Prix des carburants (DGCCRF) – Kraftstoffpreise in Frankreich</div>
         <div class="service-desc"><b>Übermittelt:</b> Koordinaten (dein Standort, die Mitte des Kartenausschnitts oder Punkte entlang der Route) mit Suchradius, nur wenn in Frankreich oder nahe der französischen Grenze gesucht wird · <b>Zweck:</b> Tankstellen und aktuelle Preise in Frankreich (offene Daten der französischen Verwaltung, Licence Ouverte 2.0) · Anbieter: französisches Wirtschaftsministerium, Plattform data.economie.gouv.fr · <a href="https://data.economie.gouv.fr/" target="_blank" rel="noopener">data.economie.gouv.fr</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">STATEC (LUSTAT) – Kraftstoffpreise in Luxemburg</div>
+        <div class="service-desc"><b>Übermittelt:</b> keine Koordinaten, nur die Abfrage der aktuell gültigen Höchstpreise; sie erfolgt nur, wenn in Luxemburg oder nahe der luxemburgischen Grenze gesucht wird · <b>Zweck:</b> amtliche Höchstpreise für Diesel, Super 95 und Super 98 in Luxemburg (offene Daten, CC0). Die Tankstellen in Luxemburg sind fest in der App hinterlegt (aus OpenStreetMap) · Anbieter: Institut national de la statistique et des études économiques du Grand-Duché de Luxembourg (STATEC) · <a href="https://lustat.statec.lu/" target="_blank" rel="noopener">lustat.statec.lu</a></div>
       </li>
       <li class="service-item">
         <div class="service-name">OSRM-Routenserver (FOSSGIS e.V.) – Routenberechnung</div>
