@@ -164,7 +164,7 @@
 <div class="header">
   <div class="header-label">Where To Fuel</div>
   <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.8">Privacy Policy</span></h1>
-  <div class="header-date">Zuletzt aktualisiert · Last updated: 1. Dezember 2026</div>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 2. Dezember 2026</div>
 </div>
 
 <div class="container">
@@ -200,7 +200,7 @@
       <li>dich auf der Karte anzuzeigen, auch auf der Karte in Android Auto, und</li>
       <li>in CarPlay eine Fahrt ab deiner aktuellen Position zu berechnen, wenn du „Neu berechnen“ oder eines der letzten Ziele wählst.</li>
     </ul>
-    <p>Dafür gehen Koordinaten an Tankerkönig, bei Suchen in Frankreich an die französische Preisdatenbank, und an OSRM (siehe Abschnitt 4), aber nie an den Entwickler. Für Luxemburg ruft die App nur die Preisliste ab, ohne Koordinaten. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
+    <p>Dafür gehen Koordinaten an Tankerkönig, bei Suchen in Frankreich an die französische Preisdatenbank, und an OSRM (siehe Abschnitt 4), aber nie an den Entwickler. Für Luxemburg, Spanien und Italien ruft die App nur die Preislisten ab, ohne Koordinaten; die Auswahl der Tankstellen in deiner Nähe erfolgt auf deinem Gerät. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
   </div>
 
   <hr class="divider">
@@ -218,6 +218,7 @@
       <li><strong>Letzte Ziele (nur iPhone):</strong> Name und Koordinaten deiner letzten fünf Ziele. CarPlay erlaubt Tank-Apps keine Zielsuche im Auto; über diese Liste kannst du dort ein Ziel wählen. Ältere Einträge fallen heraus.</li>
       <li><strong>Protokolle von Android Auto bzw. CarPlay:</strong> ein Absturzprotokoll und ein Ablaufprotokoll der letzten 120 Ereignisse. Es kann eingegebene oder gesprochene Suchbegriffe und Ziele enthalten. Es dient der Fehlersuche, ist nur bei eingeschalteten Debug-Werkzeugen sichtbar und verlässt das Gerät nur, wenn du es selbst per E-Mail sendest (siehe Abschnitt 5).</li>
       <li><strong>Unterstützung:</strong> Freiwillige Käufe auf der Seite „Where To Fuel unterstützen“ wickeln Google Play bzw. der App Store ab (siehe Abschnitt 4). Die App speichert dazu höchstens, bis wann ein Unterstützer-Abo läuft, damit sie das Abzeichen zeigen kann.</li>
+      <li><strong>Zwischenspeicher der Preislisten für Spanien und Italien:</strong> Die heruntergeladenen Listen bleiben für kurze Zeit (Spanien etwa 30 Minuten, Italien etwa 12 Stunden) im Arbeitsspeicher und im Cache-Ordner der App, damit nicht bei jedem Start erneut geladen wird. Sie enthalten keine Daten über dich.</li>
       <li><strong>Zähler der Abfragen pro Tag</strong> bei den Preis- und Routendiensten</li>
       <li><strong>Zwischenspeicher der Kartenkacheln</strong>, damit die Karte schneller lädt</li>
     </ul>
@@ -243,6 +244,14 @@
       <li class="service-item">
         <div class="service-name">STATEC (LUSTAT) – Kraftstoffpreise in Luxemburg</div>
         <div class="service-desc"><b>Übermittelt:</b> keine Koordinaten, nur die Abfrage der aktuell gültigen Höchstpreise; sie erfolgt nur, wenn in Luxemburg oder nahe der luxemburgischen Grenze gesucht wird · <b>Zweck:</b> amtliche Höchstpreise für Diesel, Super 95 und Super 98 in Luxemburg (offene Daten, CC0). Die Tankstellen in Luxemburg sind fest in der App hinterlegt (aus OpenStreetMap) · Anbieter: Institut national de la statistique et des études économiques du Grand-Duché de Luxembourg (STATEC) · <a href="https://lustat.statec.lu/" target="_blank" rel="noopener">lustat.statec.lu</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Ministerio para la Transición Ecológica y el Reto Demográfico – Kraftstoffpreise in Spanien</div>
+        <div class="service-desc"><b>Übermittelt:</b> keine Koordinaten. Die App lädt die vollständige Preisliste Spaniens (etwa 12 MB, komprimiert etwa 1,5 MB) und wählt die Tankstellen in deiner Nähe auf deinem Gerät aus. Der Abruf erfolgt nur, wenn in Spanien oder nahe der spanischen Grenze gesucht wird · <b>Zweck:</b> Tankstellen und aktuelle Preise in Spanien (amtliche offene Daten des Ministeriums; die Quelle wird in der App genannt). Die Liste wird etwa 30 Minuten auf deinem Gerät zwischengespeichert (Abschnitt 3) · Anbieter: spanisches Ministerium für ökologischen Wandel und demografische Herausforderung, Server sedeaplicaciones.minetur.gob.es · <a href="https://sedeaplicaciones.minetur.gob.es/" target="_blank" rel="noopener">sedeaplicaciones.minetur.gob.es</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Ministero delle Imprese e del Made in Italy (MIMIT) – Kraftstoffpreise in Italien</div>
+        <div class="service-desc"><b>Übermittelt:</b> keine Koordinaten. Die App lädt zwei Listen (Preise und Tankstellen, zusammen etwa 7,5 MB) und wählt die Tankstellen in deiner Nähe auf deinem Gerät aus. Der Abruf erfolgt nur, wenn in Italien oder nahe der italienischen Grenze gesucht wird · <b>Zweck:</b> Tankstellen und aktuelle Preise in Italien (offene Daten des Ministeriums, Lizenz IODL 2.0; die Quelle wird in der App genannt). Die Listen werden etwa 12 Stunden auf deinem Gerät zwischengespeichert (Abschnitt 3) · Anbieter: italienisches Ministerium für Unternehmen und Made in Italy · <a href="https://www.mimit.gov.it/" target="_blank" rel="noopener">mimit.gov.it</a></div>
       </li>
       <li class="service-item">
         <div class="service-name">OSRM-Routenserver (FOSSGIS e.V.) – Routenberechnung</div>
