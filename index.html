@@ -218,6 +218,7 @@
       <li><strong>Fahrtdaten für Android Auto und CarPlay:</strong> die aktuelle Route, die Tankstellenvorschläge und der Name des Ziels, damit das Auto sie anzeigen und neu berechnen kann</li>
       <li><strong>Letzte Ziele (nur iPhone):</strong> Name und Koordinaten deiner letzten fünf Ziele. CarPlay erlaubt Tank-Apps keine Zielsuche im Auto; über diese Liste kannst du dort ein Ziel wählen. Ältere Einträge fallen heraus.</li>
       <li><strong>Protokolle von Android Auto bzw. CarPlay:</strong> ein Absturzprotokoll und ein Ablaufprotokoll der letzten 120 Ereignisse. Es kann eingegebene oder gesprochene Suchbegriffe und Ziele enthalten. Es dient der Fehlersuche, ist nur bei eingeschalteten Debug-Werkzeugen sichtbar und verlässt das Gerät nur, wenn du es selbst per E-Mail sendest (siehe Abschnitt 5).</li>
+      <li><strong>Wartezeiten wegen Server-Limits:</strong> wie oft die App in den letzten 30 Tagen mindestens 15 Sekunden warten musste, weil ein kostenloser Dienst nur begrenzt viele Anfragen zulässt (eine Zahl und der Beginn des Zeitraums). Keine Orte, Ziele oder Suchbegriffe. Nach 30 Tagen beginnt die Zählung neu. Die Zahlen verlassen das Gerät nur, wenn du sie selbst per E-Mail sendest (siehe Abschnitt 5).</li>
       <li><strong>Unterstützung:</strong> Freiwillige Käufe auf der Seite „WhereToFuel unterstützen“ wickeln Google Play bzw. der App Store ab (siehe Abschnitt 4). Die App speichert dazu höchstens, bis wann ein Unterstützer-Abo läuft, damit sie das Abzeichen zeigen kann.</li>
       <li><strong>Zwischenspeicher der Preislisten für Spanien, Italien und Island:</strong> Die heruntergeladenen Listen bleiben für kurze Zeit (Spanien und Island etwa 30 Minuten, Italien etwa 12 Stunden) im Arbeitsspeicher und im Cache-Ordner der App, damit nicht bei jedem Start erneut geladen wird. Sie enthalten keine Daten über dich.</li>
       <li><strong>Wechselkurse:</strong> die zuletzt abgerufenen Referenzkurse der Europäischen Zentralbank mit ihrem Datum, damit Preise auch ohne Verbindung umgerechnet werden können. Sie enthalten keine Daten über dich.</li>
@@ -315,6 +316,8 @@
     <ul>
       <li>App-Version, Gerätemodell und Android- bzw. iOS-Version</li>
       <li>deine Einstellungen (Kraftstoff, Verbrauch, Tankgröße, maximaler Umweg) und die Zahl der Abfragen des Tages</li>
+      <li>wie oft die App in den letzten 30 Tagen wegen begrenzter Anfragen warten musste (siehe Abschnitt 3)</li>
+      <li>bei einer E-Mail wegen einer Wartezeit: welcher Dienst, wie lange und wann</li>
       <li>bei einem Absturz: Fehlermeldung, technischen Ablauf, den letzten Schritt und den Namen des Ziels</li>
       <li>bei den Protokollen von Android Auto bzw. CarPlay: deren Inhalt (siehe Abschnitt 3)</li>
     </ul>
@@ -339,7 +342,7 @@
   <div class="section">
     <div class="section-label">7 · Speicherdauer / Retention</div>
     <h2>Wie lange Daten gespeichert werden</h2>
-    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; die Position wird laufend überschrieben, das Ablaufprotokoll behält nur die letzten 120 Ereignisse, die Liste der letzten Ziele nur fünf Einträge. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
+    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; die Position wird laufend überschrieben, das Ablaufprotokoll behält nur die letzten 120 Ereignisse, die Liste der letzten Ziele nur fünf Einträge, die Zählung der Wartezeiten nur 30 Tage. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
   </div>
 
   <hr class="divider">
