@@ -164,7 +164,7 @@
 <div class="header">
   <div class="header-label">WhereToFuel</div>
   <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.8">Privacy Policy</span></h1>
-  <div class="header-date">Zuletzt aktualisiert · Last updated: 6. Dezember 2026</div>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 8. Dezember 2026</div>
 </div>
 
 <div class="container">
@@ -201,7 +201,7 @@
       <li>das Land deines Standorts zu erkennen, damit Orte in anderen Ländern mit ihrem Land angezeigt werden, und</li>
       <li>in CarPlay eine Fahrt ab deiner aktuellen Position zu berechnen, wenn du „Neu berechnen“ oder eines der letzten Ziele wählst.</li>
     </ul>
-    <p>Dafür gehen Koordinaten an Tankerkönig, bei Suchen in Frankreich an die französische Preisdatenbank, an OSRM und – für das Land, auf etwa 1 km gerundet – einmalig an Photon (siehe Abschnitt 4), aber nie an den Entwickler. Für Luxemburg, Spanien, Italien und Island ruft die App nur die Preislisten ab, ohne Koordinaten; die Auswahl der Tankstellen in deiner Nähe erfolgt auf deinem Gerät. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
+    <p>Dafür gehen Koordinaten an Tankerkönig, bei Suchen in Frankreich an die französische Preisdatenbank, an OSRM und – für das Land, auf etwa 1 km gerundet – einmalig an Photon bzw., wenn Photon nicht erreichbar ist, an Nominatim (siehe Abschnitt 4), aber nie an den Entwickler. Für Luxemburg, Spanien, Italien und Island ruft die App nur die Preislisten ab, ohne Koordinaten; die Auswahl der Tankstellen in deiner Nähe erfolgt auf deinem Gerät. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
   </div>
 
   <hr class="divider">
@@ -273,6 +273,10 @@
       <li class="service-item">
         <div class="service-name">Photon (komoot) – Ortssuche und Adressen</div>
         <div class="service-desc"><b>Übermittelt:</b> der Text, den du in die Felder für Start und Ziel tippst oder in Android Auto eingibst bzw. sprichst – ohne deinen Standort –, die Koordinaten eines Punkts, den du auf der Karte lange drückst, sowie bei der Ortssuche mit „Aktueller Standort“ als Start einmalig dein auf etwa 1 km gerundeter Standort (erneut erst, wenn du dich über 50 km entfernt hast) · <b>Zweck:</b> Vorschläge für Orte und Adressen, Ziel finden bzw. die Adresse des Punkts anzeigen; das Land deines Standorts, damit Orte in anderen Ländern mit ihrem Land angezeigt werden · Anbieter: komoot GmbH · <a href="https://www.komoot.com/privacy" target="_blank" rel="noopener">komoot.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Nominatim (OpenStreetMap Foundation) – Ersatz für die Ortssuche</div>
+        <div class="service-desc"><b>Übermittelt:</b> nur wenn Photon nicht erreichbar ist: der Text, den du für Start oder Ziel mit der Eingabetaste abschickst oder in Android Auto eingibst bzw. sprichst – ohne deinen Standort –, die Koordinaten eines Punkts, den du auf der Karte lange drückst, sowie einmalig dein auf etwa 1 km gerundeter Standort, um das Land zu bestimmen · <b>Zweck:</b> Orte und Adressen finden, wenn Photon ausfällt · Anbieter: OpenStreetMap Foundation, Vereinigtes Königreich (für das ein Angemessenheitsbeschluss der EU-Kommission besteht) · <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">osmfoundation.org</a></div>
       </li>
       <li class="service-item">
         <div class="service-name">OpenFreeMap – Karte auf dem Handy</div>
