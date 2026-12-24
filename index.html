@@ -164,14 +164,14 @@
 <div class="header">
   <div class="header-label">WhereToFuel</div>
   <h1>Datenschutzerklärung<br><span style="font-weight:300;opacity:.8">Privacy Policy</span></h1>
-  <div class="header-date">Zuletzt aktualisiert · Last updated: 21. Dezember 2026</div>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 24. Dezember 2026</div>
 </div>
 
 <div class="container">
 
   <div class="intro">
-    WhereToFuel zeigt dir, wo sich das Tanken auf deiner Route lohnt. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Der Entwickler betreibt keine eigenen Server und erhält von der App keine Daten über dich. Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.<br><br>
-    <em>WhereToFuel shows you where refuelling on your route pays off. The app has no user accounts, no ads, no tracking and no analytics. The developer runs no servers of their own and receives no data about you from the app. Data is sent only to the services listed below, and only when a feature needs it.</em>
+    WhereToFuel zeigt dir, wo sich das Tanken auf deiner Route lohnt. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Für die Kraftstoffpreise in Deutschland betreibt der Entwickler einen eigenen Server in Deutschland. Er erhält das Gebiet, in dem du suchst, und speichert keine IP-Adressen (siehe Abschnitt 4). Darüber hinaus erhält der Entwickler von der App keine Daten über dich. Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.<br><br>
+    <em>WhereToFuel shows you where refuelling on your route pays off. The app has no user accounts, no ads, no tracking and no analytics. For fuel prices in Germany the developer runs their own server in Germany. It receives the area you search in and stores no IP addresses (see section 4). Apart from that the developer receives no data about you from the app. Data is sent only to the services listed below, and only when a feature needs it.</em>
   </div>
 
   <div class="section">
@@ -201,7 +201,7 @@
       <li>das Land deines Standorts zu erkennen, damit Orte in anderen Ländern mit ihrem Land angezeigt werden, und</li>
       <li>in CarPlay eine Fahrt ab deiner aktuellen Position zu berechnen, wenn du „Neu berechnen“ oder eines der letzten Ziele wählst.</li>
     </ul>
-    <p>Dafür gehen Koordinaten an Tankerkönig, bei Suchen in Frankreich an die französische Preisdatenbank, an OSRM und – für das Land, auf etwa 1 km gerundet – einmalig an Photon bzw., wenn Photon nicht erreichbar ist, an Nominatim (siehe Abschnitt 4), aber nie an den Entwickler. Für Luxemburg, Spanien, Italien und Island ruft die App nur die Preislisten ab, ohne Koordinaten; die Auswahl der Tankstellen in deiner Nähe erfolgt auf deinem Gerät. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
+    <p>Dafür gehen Koordinaten bei Suchen in Deutschland an den Server des Entwicklers und an Tankerkönig, bei Suchen in Frankreich an die französische Preisdatenbank, an OSRM und – für das Land, auf etwa 1 km gerundet – einmalig an Photon bzw., wenn Photon nicht erreichbar ist, an Nominatim (siehe Abschnitt 4). Der Entwickler kann die Koordinaten auf seinem Server keiner Person zuordnen: Sie werden ohne Namen oder Kennung gesendet und nicht zusammen mit der IP-Adresse gespeichert. Für Luxemburg, Spanien, Italien und Island ruft die App nur die Preislisten ab, ohne Koordinaten; die Auswahl der Tankstellen in deiner Nähe erfolgt auf deinem Gerät. Die zuletzt bekannte Position wird auf deinem Gerät gespeichert (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android- bzw. iPhone-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
   </div>
 
   <hr class="divider">
@@ -235,12 +235,16 @@
   <div class="section">
     <div class="section-label">4 · Drittanbieter / Third-Party Services</div>
     <h2>Welche externen Dienste genutzt werden</h2>
-    <p>Für ihre Funktionen ruft die App folgende Dienste auf. Bei jedem Abruf erhält der Dienst technisch bedingt deine IP-Adresse. Name, E-Mail-Adresse oder Gerätekennungen sendet die App nicht. Die Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen.</p>
+    <p>Für ihre Funktionen ruft die App folgende Dienste auf. Bei jedem Abruf erhält der Dienst technisch bedingt deine IP-Adresse. Name, E-Mail-Adresse oder Gerätekennungen sendet die App nicht. Die Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen. Den ersten Dienst der Liste betreibt der Entwickler selbst.</p>
 
     <ul class="service-list">
       <li class="service-item">
+        <div class="service-name">Eigener Server des Entwicklers (api.strommy-tech.de) – Kraftstoffpreise in Deutschland</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten (dein Standort, die Mitte des Kartenausschnitts oder Punkte entlang der Route) mit Suchradius, dazu der Name der App (WhereToFuel) · <b>Zweck:</b> Tankstellen und aktuelle Preise in Deutschland; der Server speichert die Preise zwischen, damit Tankerkönig seltener abgefragt werden muss. Hat er für ein Gebiet keine aktuellen Preise, fragt er sie bei Tankerkönig mit den Koordinaten des Gebiets ab, ohne deine IP-Adresse weiterzugeben · <b>Gespeichert:</b> die Preise mit dem Mittelpunkt des abgefragten Gebiets, nur im Arbeitsspeicher und ohne Bezug zu dir; sie werden höchstens zwei Stunden verwendet und danach bei der nächsten Abfrage gelöscht. Deine IP-Adresse wird nur zum Beantworten der Anfrage verarbeitet und nicht gespeichert. Um die Auslastung zu messen, zählt der Server die Anfragen nach Zeit, App, Dienst, Dauer, Ergebnis und Datenmenge, ohne IP-Adresse und Koordinaten · Server in Deutschland, betrieben vom Entwickler</div>
+      </li>
+      <li class="service-item">
         <div class="service-name">Tankerkönig – Kraftstoffpreise</div>
-        <div class="service-desc"><b>Übermittelt:</b> Koordinaten (dein Standort oder die Mitte des Kartenausschnitts) mit Suchradius sowie Kennungen von Tankstellen · <b>Zweck:</b> Tankstellen und aktuelle Preise der Markttransparenzstelle für Kraftstoffe · <a href="https://creativecommons.tankerkoenig.de/" target="_blank" rel="noopener">tankerkoenig.de</a></div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten (dein Standort, die Mitte des Kartenausschnitts oder Punkte entlang der Route) mit Suchradius sowie Kennungen von Tankstellen. Die App fragt Tankerkönig direkt ab, wenn der Server des Entwicklers nicht erreichbar ist oder für das Gebiet keine aktuellen Preise hat · <b>Zweck:</b> Tankstellen und aktuelle Preise der Markttransparenzstelle für Kraftstoffe · <a href="https://creativecommons.tankerkoenig.de/" target="_blank" rel="noopener">tankerkoenig.de</a></div>
       </li>
       <li class="service-item">
         <div class="service-name">Prix des carburants (DGCCRF) – Kraftstoffpreise in Frankreich</div>
@@ -349,7 +353,7 @@
   <div class="section">
     <div class="section-label">7 · Speicherdauer / Retention</div>
     <h2>Wie lange Daten gespeichert werden</h2>
-    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; die Position wird laufend überschrieben, das Ablaufprotokoll behält nur die letzten 120 Ereignisse, die Liste der letzten Ziele nur fünf Einträge, die Zählung der Wartezeiten nur 30 Tage. Favoriten und Tankbuch-Einträge bleiben, bis du sie löschst; mit einem Fahrzeug werden auch seine Tankbuch-Einträge gelöscht. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
+    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; die Position wird laufend überschrieben, das Ablaufprotokoll behält nur die letzten 120 Ereignisse, die Liste der letzten Ziele nur fünf Einträge, die Zählung der Wartezeiten nur 30 Tage. Favoriten und Tankbuch-Einträge bleiben, bis du sie löschst; mit einem Fahrzeug werden auch seine Tankbuch-Einträge gelöscht. E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Der Server des Entwicklers verwendet die Preise mit dem Mittelpunkt des abgefragten Gebiets höchstens zwei Stunden; danach werden sie bei der nächsten Abfrage gelöscht. Die Zählung der Anfragen und technische Fehlermeldungen, beide ohne IP-Adresse und Koordinaten, werden etwa 14 Tage aufbewahrt. Wie lange die Drittanbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
   </div>
 
   <hr class="divider">
@@ -357,7 +361,7 @@
   <div class="section">
     <div class="section-label">8 · Deine Rechte / Your Rights</div>
     <h2>Deine Rechte nach der DSGVO</h2>
-    <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Wende dich dafür an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Daten auf deinem Gerät kannst du jederzeit selbst löschen (Abschnitt 3). Für Daten bei den Drittanbietern wende dich bitte an diese.</p>
+    <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Wende dich dafür an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Daten auf deinem Gerät kannst du jederzeit selbst löschen (Abschnitt 3). Für Daten bei den Drittanbietern wende dich bitte an diese. Auf dem Server des Entwicklers sind keine Daten gespeichert, die dir zugeordnet werden können.</p>
     <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), etwa bei der Behörde deines Bundeslandes.</p>
     <p>Eine automatisierte Entscheidungsfindung oder ein Profiling im Sinne von Art. 22 DSGVO findet nicht statt.</p>
   </div>
@@ -367,7 +371,7 @@
   <div class="section">
     <div class="section-label">9 · Datensicherheit / Security</div>
     <h2>Datensicherheit</h2>
-    <p>Alle Verbindungen zu den Diensten laufen verschlüsselt über HTTPS. Der Schlüssel für die Preisabfrage liegt nicht im Klartext in der App. Deine lokal gespeicherten Daten liegen im geschützten Speicherbereich der App, auf den andere Apps nicht zugreifen können. Da der Entwickler keine Server betreibt, gibt es dort auch keine Nutzerdaten, die abhandenkommen könnten.</p>
+    <p>Alle Verbindungen zu den Diensten laufen verschlüsselt über HTTPS. Der Schlüssel für die Preisabfrage liegt nicht im Klartext in der App. Deine lokal gespeicherten Daten liegen im geschützten Speicherbereich der App, auf den andere Apps nicht zugreifen können. Der Server des Entwicklers speichert keine Nutzerkonten, IP-Adressen oder Kennungen.</p>
   </div>
 
   <hr class="divider">
